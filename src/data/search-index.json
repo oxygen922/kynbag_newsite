@@ -8071,6 +8071,41 @@
     "subcategory": "shopping-bag"
   },
   {
+    "id": 65084,
+    "slug": "chanel-mini-flap-baghigh-end-grade-67",
+    "name": "Chanel Mini Flap Bag(HIGH-END GRADE)",
+    "brand": "chanel",
+    "subcategory": "mini-flap"
+  },
+  {
+    "id": 65074,
+    "slug": "chanel-mini-flap-baghigh-end-grade-66",
+    "name": "Chanel Mini Flap Bag(HIGH-END GRADE)",
+    "brand": "chanel",
+    "subcategory": "mini-flap"
+  },
+  {
+    "id": 65064,
+    "slug": "chanel-mini-flap-baghigh-end-grade-65",
+    "name": "Chanel Mini Flap Bag(HIGH-END GRADE)",
+    "brand": "chanel",
+    "subcategory": "mini-flap"
+  },
+  {
+    "id": 65054,
+    "slug": "chanel-mini-flap-baghigh-end-grade-64",
+    "name": "Chanel Mini Flap Bag(HIGH-END GRADE)",
+    "brand": "chanel",
+    "subcategory": "mini-flap"
+  },
+  {
+    "id": 65044,
+    "slug": "chanel-maxi-flap-baghigh-end-grade-2",
+    "name": "Chanel Maxi Flap bag(HIGH-END GRADE)",
+    "brand": "chanel",
+    "subcategory": "classic-flap"
+  },
+  {
     "id": "60808",
     "slug": "lv-neverwoof",
     "name": "LV Neverwoof",
@@ -18359,6 +18394,76 @@
     "name": "LV Capucines BB(high-end grade)",
     "brand": "Louis Vuitton",
     "subcategory": "capucines"
+  },
+  {
+    "id": 65104,
+    "slug": "lv-speedy-soft-25high-end-grade",
+    "name": "LV Speedy Soft 25(HIGH-END GRADE)",
+    "brand": "louis-vuitton",
+    "subcategory": "other"
+  },
+  {
+    "id": 65094,
+    "slug": "lv-pochette-metishigh-end-grade-3",
+    "name": "LV Pochette Métis(HIGH-END GRADE)",
+    "brand": "louis-vuitton",
+    "subcategory": "other"
+  },
+  {
+    "id": 65030,
+    "slug": "lv-alma-bbhigh-end-grade-12",
+    "name": "LV Alma BB(HIGH-END GRADE)",
+    "brand": "louis-vuitton",
+    "subcategory": "other"
+  },
+  {
+    "id": 65020,
+    "slug": "lv-alma-bbhigh-end-grade-11",
+    "name": "LV Alma BB(HIGH-END GRADE)",
+    "brand": "louis-vuitton",
+    "subcategory": "other"
+  },
+  {
+    "id": 65010,
+    "slug": "lv-onthego-soft-pmhigh-end-grade-3",
+    "name": "LV OnTheGo Soft PM(HIGH-END GRADE)",
+    "brand": "louis-vuitton",
+    "subcategory": "other"
+  },
+  {
+    "id": 65000,
+    "slug": "lv-onthego-soft-pmhigh-end-grade-2",
+    "name": "LV OnTheGo Soft PM(HIGH-END GRADE)",
+    "brand": "louis-vuitton",
+    "subcategory": "other"
+  },
+  {
+    "id": 64990,
+    "slug": "lv-onthego-soft-pmhigh-end-grade",
+    "name": "LV OnTheGo Soft PM(HIGH-END GRADE)",
+    "brand": "louis-vuitton",
+    "subcategory": "other"
+  },
+  {
+    "id": 64980,
+    "slug": "lv-onthego-pmhigh-end-grade-4",
+    "name": "LV OnTheGo PM(HIGH-END GRADE)",
+    "brand": "louis-vuitton",
+    "subcategory": "other"
+  },
+  {
+    "id": 64970,
+    "slug": "lv-onthego-soft-mmhigh-end-grade-2",
+    "name": "LV OnTheGo Soft MM(HIGH-END GRADE)",
+    "brand": "louis-vuitton",
+    "subcategory": "other"
+  },
+  {
+    "id": 64960,
+    "slug": "lv-onthego-soft-mmhigh-end-grade",
+    "name": "LV OnTheGo Soft MM(HIGH-END GRADE)",
+    "brand": "louis-vuitton",
+    "subcategory": "other"
   },
   {
     "id": "61133",

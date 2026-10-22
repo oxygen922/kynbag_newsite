@@ -14698,5 +14698,105 @@
     "thumb": "https://img.kynbag.com/products/lv-capucines-bbhigh-end-grade-4/1-949.jpg",
     "imageCount": 8,
     "subcategory": "capucines"
+  },
+  {
+    "id": 65104,
+    "slug": "lv-speedy-soft-25high-end-grade",
+    "name": "LV Speedy Soft 25(HIGH-END GRADE)",
+    "price": 0,
+    "brand": "louis-vuitton",
+    "thumb": "https://yutulu.com/wp-content/uploads/2026/10/9-54.jpg",
+    "imageCount": 9,
+    "subcategory": "other"
+  },
+  {
+    "id": 65094,
+    "slug": "lv-pochette-metishigh-end-grade-3",
+    "name": "LV Pochette Métis(HIGH-END GRADE)",
+    "price": 0,
+    "brand": "louis-vuitton",
+    "thumb": "https://yutulu.com/wp-content/uploads/2026/10/9-53.jpg",
+    "imageCount": 9,
+    "subcategory": "other"
+  },
+  {
+    "id": 65030,
+    "slug": "lv-alma-bbhigh-end-grade-12",
+    "name": "LV Alma BB(HIGH-END GRADE)",
+    "price": 0,
+    "brand": "louis-vuitton",
+    "thumb": "https://yutulu.com/wp-content/uploads/2026/10/9-47.jpg",
+    "imageCount": 9,
+    "subcategory": "other"
+  },
+  {
+    "id": 65020,
+    "slug": "lv-alma-bbhigh-end-grade-11",
+    "name": "LV Alma BB(HIGH-END GRADE)",
+    "price": 0,
+    "brand": "louis-vuitton",
+    "thumb": "https://yutulu.com/wp-content/uploads/2026/10/9-46.jpg",
+    "imageCount": 9,
+    "subcategory": "other"
+  },
+  {
+    "id": 65010,
+    "slug": "lv-onthego-soft-pmhigh-end-grade-3",
+    "name": "LV OnTheGo Soft PM(HIGH-END GRADE)",
+    "price": 0,
+    "brand": "louis-vuitton",
+    "thumb": "https://yutulu.com/wp-content/uploads/2026/10/9-45.jpg",
+    "imageCount": 9,
+    "subcategory": "other"
+  },
+  {
+    "id": 65000,
+    "slug": "lv-onthego-soft-pmhigh-end-grade-2",
+    "name": "LV OnTheGo Soft PM(HIGH-END GRADE)",
+    "price": 0,
+    "brand": "louis-vuitton",
+    "thumb": "https://yutulu.com/wp-content/uploads/2026/10/9-44.jpg",
+    "imageCount": 9,
+    "subcategory": "other"
+  },
+  {
+    "id": 64990,
+    "slug": "lv-onthego-soft-pmhigh-end-grade",
+    "name": "LV OnTheGo Soft PM(HIGH-END GRADE)",
+    "price": 0,
+    "brand": "louis-vuitton",
+    "thumb": "https://yutulu.com/wp-content/uploads/2026/10/9-43.jpg",
+    "imageCount": 9,
+    "subcategory": "other"
+  },
+  {
+    "id": 64980,
+    "slug": "lv-onthego-pmhigh-end-grade-4",
+    "name": "LV OnTheGo PM(HIGH-END GRADE)",
+    "price": 0,
+    "brand": "louis-vuitton",
+    "thumb": "https://yutulu.com/wp-content/uploads/2026/10/9-42.jpg",
+    "imageCount": 9,
+    "subcategory": "other"
+  },
+  {
+    "id": 64970,
+    "slug": "lv-onthego-soft-mmhigh-end-grade-2",
+    "name": "LV OnTheGo Soft MM(HIGH-END GRADE)",
+    "price": 0,
+    "brand": "louis-vuitton",
+    "thumb": "https://yutulu.com/wp-content/uploads/2026/10/9-41.jpg",
+    "imageCount": 9,
+    "subcategory": "other"
+  },
+  {
+    "id": 64960,
+    "slug": "lv-onthego-soft-mmhigh-end-grade",
+    "name": "LV OnTheGo Soft MM(HIGH-END GRADE)",
+    "price": 0,
+    "brand": "louis-vuitton",
+    "thumb": "https://yutulu.com/wp-content/uploads/2026/10/9-40.jpg",
+    "imageCount": 9,
+    "subcategory": "other"
   }
 ]
