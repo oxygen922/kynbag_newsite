@@ -16543,5 +16543,24 @@
     ],
     "createdAt": "2026-09-25T13:11:06",
     "subcategory": "shoulder-bag"
+  },
+  {
+    "id": 65116,
+    "slug": "ysl-amalia-in-suedehigh-end-grade",
+    "name": "YSL AMALIA in suede(HIGH-END GRADE)",
+    "description": "",
+    "price": 0,
+    "originalPrice": 0,
+    "brand": "ysl",
+    "images": [],
+    "categories": [],
+    "subcategory": "shoulder-bag",
+    "colors": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "tags": [],
+    "createdAt": "2026-10-25T01:49:28"
   }
 ]
