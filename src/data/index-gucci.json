@@ -5328,5 +5328,85 @@
     "thumb": "https://img.kynbag.com/products/gucci-ophidia-small-shoulder-bag-3/1-57.jpg",
     "imageCount": 8,
     "subcategory": "mini-bag"
+  },
+  {
+    "id": 65396,
+    "slug": "gucci-starlet-medium-shoulder-baghigh-end-grade-4",
+    "name": "GUCCI Starlet medium shoulder bag(HIGH-END GRADE)",
+    "price": 0,
+    "brand": "gucci",
+    "thumb": "https://yutulu.com/wp-content/uploads/2026/11/9-7.jpg",
+    "imageCount": 9,
+    "subcategory": "shoulder-bag"
+  },
+  {
+    "id": 65386,
+    "slug": "gucci-starlet-medium-shoulder-baghigh-end-grade-3",
+    "name": "GUCCI Starlet medium shoulder bag(HIGH-END GRADE)",
+    "price": 0,
+    "brand": "gucci",
+    "thumb": "https://yutulu.com/wp-content/uploads/2026/11/9-6.jpg",
+    "imageCount": 9,
+    "subcategory": "shoulder-bag"
+  },
+  {
+    "id": 65376,
+    "slug": "gucci-starlet-medium-shoulder-baghigh-end-grade-2",
+    "name": "GUCCI Starlet medium shoulder bag(HIGH-END GRADE)",
+    "price": 0,
+    "brand": "gucci",
+    "thumb": "https://yutulu.com/wp-content/uploads/2026/11/9-5.jpg",
+    "imageCount": 9,
+    "subcategory": "shoulder-bag"
+  },
+  {
+    "id": 65366,
+    "slug": "gucci-starlet-medium-shoulder-baghigh-end-grade",
+    "name": "GUCCI Starlet medium shoulder bag(HIGH-END GRADE)",
+    "price": 0,
+    "brand": "gucci",
+    "thumb": "https://yutulu.com/wp-content/uploads/2026/11/9-4.jpg",
+    "imageCount": 9,
+    "subcategory": "shoulder-bag"
+  },
+  {
+    "id": 65356,
+    "slug": "gucci-starlet-large-shoulder-baghigh-end-grade-4",
+    "name": "GUCCI Starlet large shoulder bag(HIGH-END GRADE)",
+    "price": 0,
+    "brand": "gucci",
+    "thumb": "https://yutulu.com/wp-content/uploads/2026/11/9-3.jpg",
+    "imageCount": 9,
+    "subcategory": "tote"
+  },
+  {
+    "id": 65345,
+    "slug": "gucci-starlet-large-shoulder-baghigh-end-grade-3",
+    "name": "GUCCI Starlet large shoulder bag(HIGH-END GRADE)",
+    "price": 0,
+    "brand": "gucci",
+    "thumb": "https://yutulu.com/wp-content/uploads/2026/11/10.jpg",
+    "imageCount": 10,
+    "subcategory": "tote"
+  },
+  {
+    "id": 65335,
+    "slug": "gucci-starlet-large-shoulder-baghigh-end-grade-2",
+    "name": "GUCCI Starlet large shoulder bag(HIGH-END GRADE)",
+    "price": 0,
+    "brand": "gucci",
+    "thumb": "https://yutulu.com/wp-content/uploads/2026/11/9-1.jpg",
+    "imageCount": 9,
+    "subcategory": "tote"
+  },
+  {
+    "id": 65324,
+    "slug": "gucci-starlet-large-shoulder-baghigh-end-grade",
+    "name": "GUCCI Starlet large shoulder bag(HIGH-END GRADE)",
+    "price": 0,
+    "brand": "gucci",
+    "thumb": "https://yutulu.com/wp-content/uploads/2026/11/9.jpg",
+    "imageCount": 9,
+    "subcategory": "tote"
   }
 ]
