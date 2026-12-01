@@ -33682,5 +33682,35 @@
     "isFeatured": false,
     "tags": [],
     "createdAt": "2026-10-20T03:39:20"
+  },
+  {
+    "id": 65413,
+    "slug": "chanel-classic-11-12-handbaghigh-end-grade-40",
+    "name": "CHANEL Classic 11.12 Handbag(HIGH-END GRADE)",
+    "description": "",
+    "price": 0,
+    "originalPrice": 0,
+    "brand": "chanel",
+    "images": [
+      "https://yutulu.com/wp-content/uploads/2026/11/IMG_1389.jpg",
+      "https://yutulu.com/wp-content/uploads/2026/11/9-8.jpg",
+      "https://yutulu.com/wp-content/uploads/2026/11/8-8.jpg",
+      "https://yutulu.com/wp-content/uploads/2026/11/7-8.jpg",
+      "https://yutulu.com/wp-content/uploads/2026/11/6-8.jpg",
+      "https://yutulu.com/wp-content/uploads/2026/11/5-8.jpg",
+      "https://yutulu.com/wp-content/uploads/2026/11/4-8.jpg",
+      "https://yutulu.com/wp-content/uploads/2026/11/3-8.jpg",
+      "https://yutulu.com/wp-content/uploads/2026/11/2-8.jpg",
+      "https://yutulu.com/wp-content/uploads/2026/11/1-8.jpg"
+    ],
+    "categories": [],
+    "subcategory": "classic-flap",
+    "colors": [],
+    "rating": 0,
+    "reviewCount": 0,
+    "isNew": true,
+    "isFeatured": false,
+    "tags": [],
+    "createdAt": "2026-11-28T08:43:50"
   }
 ]
